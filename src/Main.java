@@ -32,6 +32,12 @@ public class Main {
         childObj.printUserAddress();
         childObj.printHelloWorld();
 
+//        task 5
+        ChildOfInterFaces childObj2 = new ChildOfInterFaces();
+        childObj2.method1();
+        childObj2.method2();
+        childObj2.method3();
+
 
     }
 
