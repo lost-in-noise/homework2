@@ -20,6 +20,19 @@ public class Main {
                 System.out.println(arr[i]);
             }
         }
+
+//        task 4
+        ChildOfAbstractClass childObj = new ChildOfAbstractClass();
+
+        childObj.setUserAge(38);
+        childObj.userName = "Nancy Kikvadze";
+        childObj.userAddress = "Georgia, Tbilisi";
+        childObj.printUserName(childObj.userName);
+        childObj.printUserAge();
+        childObj.printUserAddress();
+        childObj.printHelloWorld();
+
+
     }
 
 }
