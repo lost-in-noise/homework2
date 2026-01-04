@@ -39,6 +39,12 @@ public class Main {
         childObj2.method3();
 
 
+//        task 6
+        int[] arrOfNumbers = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10};
+        String[] arrOfStrings = {"a", "b", "c", "d", "e", "f"};
+        ClassForOverloading classObj = new ClassForOverloading();
+        classObj.printArray(arrOfNumbers);
+        classObj.printArray(arrOfStrings);
     }
 
 }
